@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>咔皮呆的小窝</title>
+    <link>https://blog.leever.cn/</link>
+    <description>也许不常有人造访，但我仍会在这里记录我的生活乃至梦想，致那为数不多像你一样关注着我的人</description>
+    <language>zh-CN</language>
+    <copyright>All rights reserved 2026, KARPED1EM</copyright>
+    <lastBuildDate>Sat, 04 Apr 2026 17:07:14 GMT</lastBuildDate>
+    <generator>Hexo</generator>
+    <atom:link href="https://blog.leever.cn/rss2.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>全系列站点网络架构变更</title>
+      <link>https://blog.leever.cn/posts/17270/</link>
+      <description>
+        <![CDATA[<h2 id="TL-DR"><a href="#TL-DR" class="headerlink" title="TL;DR"></a>TL;DR</h2><p>本站已从 境内源站 + <a]]>
+      </description>
+      <author>KARPED1EM</author>
+      <category domain="https://blog.leever.cn/categories/%E5%B0%8F%E7%AA%9D%E9%82%A3%E4%BA%9B%E4%BA%8B/">小窝那些事</category>
+      <category domain="https://blog.leever.cn/tags/%E5%8D%9A%E5%AE%A2/">博客</category>
+      <category domain="https://blog.leever.cn/tags/Cloudflare/">Cloudflare</category>
+      <category domain="https://blog.leever.cn/tags/EdgeOne/">EdgeOne</category>
+      <category domain="https://blog.leever.cn/tags/Ubuntu/">Ubuntu</category>
+      <category domain="https://blog.leever.cn/tags/%E8%BD%AF%E8%B7%AF%E7%94%B1/">软路由</category>
+      <category domain="https://blog.leever.cn/tags/Docker/">Docker</category>
+      <category domain="https://blog.leever.cn/tags/Wireguard/">Wireguard</category>
+      <pubDate>Mon, 02 Feb 2026 03:48:57 GMT</pubDate>
+    </item>
+    <item>
+      <title>占位符</title>
+      <link>https://blog.leever.cn/posts/47490/</link>
+      <description>
+        <![CDATA[<blockquote>
+<p>我躺在床上，没在看手机，怎么也无法入眠。才发现，没有手机已经难以让大脑思考，我失去了中学时睡前通过幻想送自己进入梦境的能力。</p>
+</blockquote>
+<p>有时，想写点什么。上的每一节课，看的每一个视频，刷的每一篇帖子，收到的每一条消息]]>
+      </description>
+      <author>KARPED1EM</author>
+      <category domain="https://blog.leever.cn/categories/%E7%94%9F%E6%B4%BB/">生活</category>
+      <category domain="https://blog.leever.cn/tags/%E9%95%BF%E5%A4%A7/">长大</category>
+      <pubDate>Tue, 26 Nov 2024 06:14:44 GMT</pubDate>
+    </item>
+    <item>
+      <title>站点隐性转发以及Meta同步</title>
+      <link>https://blog.leever.cn/posts/44772/</link>
+      <description>
+        <![CDATA[<div class="note warning flat"><p>本文章的部分代码由 <a href="https://claude.ai/">Claude 3.5 Sonnet</a>]]>
+      </description>
+      <author>KARPED1EM</author>
+      <category domain="https://blog.leever.cn/categories/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/">技术笔记</category>
+      <category domain="https://blog.leever.cn/tags/Html/">Html</category>
+      <category domain="https://blog.leever.cn/tags/Javascript/">Javascript</category>
+      <pubDate>Mon, 02 Sep 2024 22:35:43 GMT</pubDate>
+    </item>
+    <item>
+      <title>小窝的起源与我想讲的一些事</title>
+      <link>https://blog.leever.cn/posts/10673/</link>
+      <description>
+        <![CDATA[<div class="note info flat"><p>这是新的置顶博文，本来是想直接对旧文作修改，奈何舍不得覆盖，便写一篇新的替换掉置顶。附：<a]]>
+      </description>
+      <author>KARPED1EM</author>
+      <category domain="https://blog.leever.cn/categories/%E5%B0%8F%E7%AA%9D%E9%82%A3%E4%BA%9B%E4%BA%8B/">小窝那些事</category>
+      <category domain="https://blog.leever.cn/tags/%E5%8D%9A%E5%AE%A2/">博客</category>
+      <category domain="https://blog.leever.cn/tags/Hexo/">Hexo</category>
+      <category domain="https://blog.leever.cn/tags/Github/">Github</category>
+      <pubDate>Sat, 10 Aug 2024 15:31:41 GMT</pubDate>
+    </item>
+    <item>
+      <title>ATRI:不知喜悦，何来悲伤</title>
+      <link>https://blog.leever.cn/posts/14360/</link>
+      <description>逐渐想不起一个人，是什么样的感觉呢？是先忘记脸，还是声音？</description>
+      <author>KARPED1EM</author>
+      <category domain="https://blog.leever.cn/categories/%E8%A2%AB%E4%BA%8C%E6%AC%A1%E5%85%83%E9%9C%87%E6%92%BC/">被二次元震撼</category>
+      <category domain="https://blog.leever.cn/tags/%E7%95%AA%E5%89%A7/">番剧</category>
+      <category domain="https://blog.leever.cn/tags/%E6%84%9F%E6%82%9F/">感悟</category>
+      <category domain="https://blog.leever.cn/tags/%E6%81%8B%E7%88%B1/">恋爱</category>
+      <pubDate>Sat, 27 Apr 2024 12:24:48 GMT</pubDate>
+    </item>
+    <item>
+      <title>时间对我们普通人来说意味着什么？</title>
+      <link>https://blog.leever.cn/posts/11984/</link>
+      <description>
+        <![CDATA[<blockquote>
+<p>不过是仅仅10年罢了。——]]>
+      </description>
+      <author>KARPED1EM</author>
+      <category domain="https://blog.leever.cn/categories/%E8%A2%AB%E4%BA%8C%E6%AC%A1%E5%85%83%E9%9C%87%E6%92%BC/">被二次元震撼</category>
+      <category domain="https://blog.leever.cn/tags/%E7%95%AA%E5%89%A7/">番剧</category>
+      <category domain="https://blog.leever.cn/tags/%E6%84%9F%E6%82%9F/">感悟</category>
+      <pubDate>Thu, 14 Dec 2023 06:32:48 GMT</pubDate>
+    </item>
+    <item>
+      <title>好想知道答案</title>
+      <link>https://blog.leever.cn/posts/11465/</link>
+      <description>现在看来这篇博文有点情绪化了，我就暂且不公开了</description>
+      <author>KARPED1EM</author>
+      <category domain="https://blog.leever.cn/categories/%E7%94%9F%E6%B4%BB/">生活</category>
+      <category domain="https://blog.leever.cn/tags/%E6%81%8B%E7%88%B1/">恋爱</category>
+      <category domain="https://blog.leever.cn/tags/%E9%95%BF%E5%A4%A7/">长大</category>
+      <pubDate>Fri, 15 Sep 2023 15:45:15 GMT</pubDate>
+    </item>
+    <item>
+      <title>冰海战记：爱，是一种歧视</title>
+      <link>https://blog.leever.cn/posts/43215/</link>
+      <description>
+        <![CDATA[<h2 id="这部番对我意味着什么"><a href="#这部番对我意味着什么" class="headerlink"]]>
+      </description>
+      <author>KARPED1EM</author>
+      <category domain="https://blog.leever.cn/categories/%E8%A2%AB%E4%BA%8C%E6%AC%A1%E5%85%83%E9%9C%87%E6%92%BC/">被二次元震撼</category>
+      <category domain="https://blog.leever.cn/tags/%E7%95%AA%E5%89%A7/">番剧</category>
+      <category domain="https://blog.leever.cn/tags/%E6%84%9F%E6%82%9F/">感悟</category>
+      <pubDate>Wed, 14 Dec 2022 15:35:13 GMT</pubDate>
+    </item>
+    <item>
+      <title>为站点添加帧数显示浮窗</title>
+      <link>https://blog.leever.cn/posts/20526/</link>
+      <description>
+        <![CDATA[<h2 id="有一说一"><a href="#有一说一" class="headerlink" title="有一说一"></a>有一说一</h2><div class="note info]]>
+      </description>
+      <author>KARPED1EM</author>
+      <category domain="https://blog.leever.cn/categories/%E5%8D%9A%E5%AE%A2%E7%BE%8E%E5%8C%96/">博客美化</category>
+      <category domain="https://blog.leever.cn/tags/%E5%8D%9A%E5%AE%A2/">博客</category>
+      <category domain="https://blog.leever.cn/tags/Butterfly/">Butterfly</category>
+      <category domain="https://blog.leever.cn/tags/%E9%AD%94%E6%94%B9/">魔改</category>
+      <pubDate>Mon, 05 Dec 2022 07:36:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>来自一年前自己的信</title>
+      <link>https://blog.leever.cn/posts/43099/</link>
+      <description>
+        <![CDATA[<p>好几个月前我收到了一封名为《来自一年前的你的信》的邮件，然而当时正好忙忘记了。于是这篇邮件尘封到现在才被我翻出来。</p>
+<p><img]]>
+      </description>
+      <author>KARPED1EM</author>
+      <category domain="https://blog.leever.cn/categories/%E9%9A%8F%E8%AE%B0/">随记</category>
+      <category domain="https://blog.leever.cn/tags/%E6%97%B6%E5%85%89%E9%82%AE%E5%B1%80/">时光邮局</category>
+      <pubDate>Tue, 15 Nov 2022 16:41:55 GMT</pubDate>
+    </item>
+    <item>
+      <title>找到了曾经博客的痕迹</title>
+      <link>https://blog.leever.cn/posts/15185/</link>
+      <description>
+        <![CDATA[<h2 id="起因"><a href="#起因" class="headerlink"]]>
+      </description>
+      <author>KARPED1EM</author>
+      <category domain="https://blog.leever.cn/categories/%E5%B0%8F%E7%AA%9D%E9%82%A3%E4%BA%9B%E4%BA%8B/">小窝那些事</category>
+      <category domain="https://blog.leever.cn/tags/%E5%8D%9A%E5%AE%A2/">博客</category>
+      <category domain="https://blog.leever.cn/tags/%E9%BB%91%E5%8E%86%E5%8F%B2/">黑历史</category>
+      <pubDate>Sun, 18 Sep 2022 17:49:08 GMT</pubDate>
+    </item>
+    <item>
+      <title>小窝的起源和我想讲的一些话</title>
+      <link>https://blog.leever.cn/posts/64703/</link>
+      <description>
+        <![CDATA[<div class="note info flat"><p>鉴于在通过<a]]>
+      </description>
+      <author>KARPED1EM</author>
+      <category domain="https://blog.leever.cn/categories/%E5%B0%8F%E7%AA%9D%E9%82%A3%E4%BA%9B%E4%BA%8B/">小窝那些事</category>
+      <category domain="https://blog.leever.cn/tags/%E5%8D%9A%E5%AE%A2/">博客</category>
+      <category domain="https://blog.leever.cn/tags/Hexo/">Hexo</category>
+      <category domain="https://blog.leever.cn/tags/Github/">Github</category>
+      <pubDate>Sun, 18 Sep 2022 14:38:43 GMT</pubDate>
+    </item>
+    <item>
+      <title>Hello World</title>
+      <link>https://blog.leever.cn/posts/16107/</link>
+      <description>
+        <![CDATA[<p><strong>这是这个博客的第一个文章，用于测试且具有纪念意义</strong></p>
+<p><img src="/../images/posts/Hello-World/Chi.jpg"]]>
+      </description>
+      <author>KARPED1EM</author>
+      <category domain="https://blog.leever.cn/categories/%E5%B0%8F%E7%AA%9D%E9%82%A3%E4%BA%9B%E4%BA%8B/">小窝那些事</category>
+      <category domain="https://blog.leever.cn/tags/%E6%B5%8B%E8%AF%95/">测试</category>
+      <pubDate>Wed, 14 Sep 2022 19:28:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
